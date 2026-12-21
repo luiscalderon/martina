@@ -1,0 +1,25 @@
+{
+  "name": "martina-github",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node teste.mjs",
+    "buscar": "node buscar.mjs",
+    "preencher": "node preencher.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luiscalderon/martina.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/luiscalderon/martina/issues"
+  },
+  "homepage": "https://github.com/luiscalderon/martina#readme",
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
